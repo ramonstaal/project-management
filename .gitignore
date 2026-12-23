@@ -2,6 +2,8 @@
 /prive/*
 !/prive/instellen.php
 *.sqlite*
+*.db
+*.db-*
 .env*
 
 # Verkleinde foto's, de site maakt ze zelf
