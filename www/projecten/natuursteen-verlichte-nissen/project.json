@@ -1,0 +1,22 @@
+{
+    "titel": "Natuursteen met licht in de nissen",
+    "beschrijving": "Een wand van steenstrips loopt door van het toilet tot in de douche. Spotjes in de nissen laten het reliëf zien.",
+    "dienst": "Badkamer",
+    "plaats": "",
+    "periode": {
+        "van": "",
+        "tot": ""
+    },
+    "zichtbaar": true,
+    "volgorde": 2,
+    "fotos": [
+        {
+            "bestand": "steen-wand.webp",
+            "omschrijving": "Wand van steenstrips met verlichte nissen, zwevend toilet en inloopdouche"
+        },
+        {
+            "bestand": "steen-wastafels.webp",
+            "omschrijving": "Twee natuurstenen waskommen op een donker houten meubel onder een verlichte spiegel"
+        }
+    ]
+}

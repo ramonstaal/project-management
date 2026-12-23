@@ -1,0 +1,22 @@
+{
+    "titel": "Drempelvrij douchen",
+    "beschrijving": "Een vlakke vloer zonder opstap, met een opklapbaar zitje en een handgreep aan de muur.",
+    "dienst": "Badkamer",
+    "plaats": "",
+    "periode": {
+        "van": "",
+        "tot": ""
+    },
+    "zichtbaar": true,
+    "volgorde": 4,
+    "fotos": [
+        {
+            "bestand": "comfort-overzicht.webp",
+            "omschrijving": "Badkamer met vlakke vloer, wastafelmeubel en verlichte spiegel"
+        },
+        {
+            "bestand": "comfort-douche.webp",
+            "omschrijving": "Douche met opklapbaar zitje en witte handgreep"
+        }
+    ]
+}

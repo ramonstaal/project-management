@@ -1,0 +1,11 @@
+# Wachtwoord, sleutels, database, sessies en klantgegevens
+/prive/*
+!/prive/instellen.php
+*.sqlite*
+.env*
+
+# Verkleinde foto's, de site maakt ze zelf
+/www/projecten/*/klein/
+
+.DS_Store
+/.claude/

@@ -1,0 +1,22 @@
+{
+    "titel": "Zwart op zandkleur",
+    "beschrijving": "Grote lichte tegels met een zwarte regendouche, een zwarte radiator en een lange afvoergoot.",
+    "dienst": "Badkamer",
+    "plaats": "",
+    "periode": {
+        "van": "",
+        "tot": ""
+    },
+    "zichtbaar": true,
+    "volgorde": 3,
+    "fotos": [
+        {
+            "bestand": "zwart-inloopdouche.webp",
+            "omschrijving": "Inloopdouche met glaswand, zwarte regendouche en zwevend toilet"
+        },
+        {
+            "bestand": "zwart-radiator.webp",
+            "omschrijving": "Zwarte handdoekradiator naast de inloopdouche"
+        }
+    ]
+}

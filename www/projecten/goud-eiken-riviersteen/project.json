@@ -1,0 +1,30 @@
+{
+    "titel": "Goud, eiken en riviersteen",
+    "beschrijving": "Een ligbad en een aparte douche in één ruimte. De kranen komen uit de muur, de douchevloer is van kiezels en het mozaïek uit de nis komt terug in de douche.",
+    "dienst": "Badkamer",
+    "plaats": "",
+    "periode": {
+        "van": "",
+        "tot": ""
+    },
+    "zichtbaar": true,
+    "volgorde": 1,
+    "fotos": [
+        {
+            "bestand": "goud-wastafels.webp",
+            "omschrijving": "Eiken wastafelmeubel met twee gemarmerde waskommen en gouden inbouwkranen"
+        },
+        {
+            "bestand": "goud-douche.webp",
+            "omschrijving": "Glazen douche met zwart frame, gouden regendouche en kiezelvloer"
+        },
+        {
+            "bestand": "goud-overzicht.webp",
+            "omschrijving": "Overzicht met zwevend toilet, mozaïeknis, zwarte radiator en douche"
+        },
+        {
+            "bestand": "goud-bad.webp",
+            "omschrijving": "Ligbad naast het wastafelmeubel, met verlichte spiegel"
+        }
+    ]
+}
