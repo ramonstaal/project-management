@@ -9,3 +9,6 @@
 
 .DS_Store
 /.claude/
+
+# Originele foto's, alleen lokaal
+/photos/
